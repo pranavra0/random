@@ -1,0 +1,1 @@
+javascript:void(document.head.appendChild(document.createElement('style')).textContent='*{background-color:#222!important;color:#eee!important}a{color:#9bf!important}:root{color-scheme:dark}')
